@@ -91,22 +91,6 @@ I enjoy exploring how applications move from development to deployment and how a
 
 ---
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=1101anushka&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
-</p>
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=1101anushka&theme=tokyo-night&hide_border=true" alt="Contribution Activity Graph" />
-</p>
-
----
-
 ## 🌱 What I'm Currently Working On
 
 - 🐳 Dockerfiles, image optimization, and container workflows
